@@ -1,19 +1,7 @@
 let studyHours = 0;
 
-function addStudyTime(hours) {
-    studyHours = studyHours + hours;
-
+function updateDisplay() {
     document.querySelector(".study-time").innerHTML = studyHours + "Hours";
-
-    updateStatusMessage();
-}
-
-function resetHours() {
-    studyHours = 0;
-
-    document.querySelector(".study-time").innerHTML = studyHours + "Hours";
-
-    updateStatusMessage();
 }
 
 function updateStatusMessage() {
@@ -25,29 +13,29 @@ function updateStatusMessage() {
     }
 
     message.classList.add("active");
-}
 
-/* Alternative pattern:
--- Create an updateDisplay() function wnen multiple
--- Function need to update the same UI.
--- Makes Future changes easier because update happens in one place.
-
-See below:
-
-function updateDisplay() {
-    document.querySelector(".study-time").innerHTML = studyHours + "Hours";
 }
 
 function addStudyTime(hours) {
-    studyHours + studyHours + hours;
+    studyHours = studyHours + hours;
 
-    updateDisplay();
+    updateDisplay()
+
+    updateStatusMessage();
 }
 
 function resetHours() {
     studyHours = 0;
-    
-    updateDisplay();
+
+    updateDisplay()
+
+    updateStatusMessage();
 }
-  Remember, parameter are the values inside the (), and it is used when the function needs information from outside. If the function alredy knows exactly what to do, no need to add values inside the (), just leave it empty.
-*/
+
+function removeStudyTime(hours) {
+    studyHours = studyHours - hours
+
+    updateDisplay()
+
+    updateStatusMessage();
+}

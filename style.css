@@ -39,7 +39,7 @@ h2, h3, p {
 }
 
 .status-message.active{
-    color: rgb(213, 207, 200);
+    color: rgb(238, 205, 168);
     font-weight: bold;
     transform: scale(1.1);
 }
