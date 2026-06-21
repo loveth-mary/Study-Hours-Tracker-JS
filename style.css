@@ -1,0 +1,62 @@
+body {
+    background-color: #2c3c3e50;
+    color: white;
+    font-family: Arial, Helvetica, sans-serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    margin: 0;
+}
+
+.container {
+    background-color: #34495e;
+    padding: 40px;
+    border-radius: 15px;
+    text-align: center;
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.4);
+    width: 90%;
+    max-width: 450px;
+}
+
+h1 {
+    margin-top: 0;
+    margin-bottom: 30px;
+}
+
+h2, h3, p {
+    margin: 15px 0;
+}
+
+.study-time {
+    font-size: 2rem;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.status-message {
+    font-size: 1.2rem;
+}
+
+.status-message.active{
+    color: rgb(213, 207, 200);
+    font-weight: bold;
+    transform: scale(1.1);
+}
+
+button {
+    padding: 12px 20px;
+    margin: 8px;
+    border: none;
+    border-radius: 8px;
+    font-weight: bold;
+    cursor: pointer;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.3);
+    transition: all 0.3 ease;
+}
+
+button:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 8px 15px rgba(0, 0, 0, 0.4);
+    background-color: rgb(213, 207, 200);
+}

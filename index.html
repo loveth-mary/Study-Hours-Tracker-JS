@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Study Hours Tracker</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Study Hours Tracker</h1>
+
+        <h2>Daily Study Time</h2>
+
+        <p class="study-time">0 Hours</p>
+
+        <button onclick="addStudyTime(0.5)">+30 Minutes</button>
+
+        <button onclick="addStudyTime(1)">+1 Hour</button>
+
+        <button onclick="addStudyTime(-0.5)">-30 Minutes</button>
+
+        <h3>Daily Goal: 2 Hours</h3>
+
+        <p class="status-message"></p>
+
+        <button onclick="resetHours()">Reset</button>
+    </div>
+
+    <script src="scrpt.js"></script>
+</body>
+</html>
