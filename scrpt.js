@@ -8,8 +8,10 @@ function updateStatusMessage() {
     let message = document.querySelector(".status-message");
     if (studyHours >= 2) {
         message.innerHTML = "Congratulations! You completed your daily goal!";
-    } else {
+    } else if (studyHours < 2 && studyHours > 0) {
         message.innerHTML = "Keep going!";
+    } else {
+        message.innerHTML = "";
     }
 
     message.classList.add("active");
